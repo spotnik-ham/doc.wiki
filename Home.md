@@ -54,7 +54,30 @@ via le téléphone en partage de connexion il faut configurer le SSID en "ADMIN-
 4/ configuration d'un autre wifi ou autre réseau Ethernet
 pour cela utilisé le choix 7 du menu , vous arriver dans nmtui qui est l'interface "dialog" en mode console de Network Manager , il faut choisir "Activate a connexion" la liste des connexion disponible s'affiche , il suffit de clicker sur le réseau wifi et de rentrer la clef , puis de choisir "activate" dans le menu.
 
-Choisissez ensuite le "réseau" ou Protocol à activer, RRF ou FON pour les réseaux, EchoLink ou Free Radio Network.
+Choisissez ensuite le "réseaux" à activer, RRF(1) ou FON(2) dans le menu.
+
+pour les réseaux, EchoLink ou Free Radio Network, (3 & 4) ils nécessitent une configuration un peu plus poussé qui sera abordé dans le chapitre "Configuration Avancé", rassurez vous ce n'est pas insurmontable. Elles seront automatisés dans la version 1.1 de Hot-Spotnik.
+
+Chaptire 2 / Utilisation courante
+
+2 cas de figure : par le menu , via la radio en DTMF.
+1/ via le menu
+l'usage le plus fréquent est le changement de réseaux , cela se fait simplement dans le menu , choix 1,2,3 ou 4.
+la visualisation du système en fonction se fait par le choix 5 et permets également de passer un certain nombre de commandes au programme.
+
+2/ via la radio en DTMF
+les choix principaux sont disponible via une séquence DTMF résumé ci-dessous:
+
+94# -> force la connexion au Wifi du smartphone
+95# -> re démarre le Network manager en cas de soucis
+96# -> relance Hot-Spotnik sur le Réseau des Répeteurs Francophones
+97# -> relance Hot-Spotnik sur le Réseau French Open Network
+98# -> relance Hot-Spotnik sur le Free Radio Network
+99# -> relance Hot-Spotnik sur le Réseau EchoLink
+
+
+
+
   
 
   
