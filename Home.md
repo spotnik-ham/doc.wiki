@@ -32,7 +32,10 @@ le choix 8 permets de régler la sortie audio l'entrée venant du TX se règle a
 
 les choix de 9 à 13 permettent de configurer les différents mode de fonctionnement , rassurez vous tout est pré défini , il y a très peu de paramètres a rentrer dans les fichiers.
  
-les fichiers svxlink.xxx un seul paramètre est a modifié pour un fonctionnement de base , il s'agit de VOTRE indicatif.
+les fichiers svxlink.xxx un seul paramètre est a modifié pour un fonctionnement de base , il s'agit de VOTRE indicatif que vous allez trouver dans les 4 fichiers svxlink.echo, svxlink.rrf,svxlink.frn,svxlink.fon
+il suffit de remplacer F5XYZ par votre indicatif. de faire F2 pour enregistrer et F10 pour revenir au menu .
+c'est un éditeur tout simple comme n'importe lequel...
+
 ```
 ##### Mettez votre CALL ##
 
