@@ -43,7 +43,13 @@ CALLSIGN=F5XYZ
 
 ##########################
 ```
+une fois ces configurations de base faite votre système est opérationnel!
 
+
+2/ Configuration via le téléphone , la même configuration peut etre faite depuis un smatphone , il faut pour cela installé SSH Juice diponible sur le play store
+
+3/ configuration Wifi
+via le téléphone en partage de connexion il faut configurer le SSID en "ADMIN-SPOTNIK" et la clef en "0000000000" c'est a dire 10 x 0 , la connexion est automatique si ce réseau est disponible a porté ou via le menu ou encore en DTMF depuis un talkie , pour cela il faut envoyer la séquence "94#" depuis le talkie. 
 
   
 
