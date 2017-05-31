@@ -43,13 +43,19 @@ CALLSIGN=F5XYZ
 
 ##########################
 ```
-une fois ces configurations de base faite votre système est opérationnel!
+une fois ces configurations de base faite votre système est opérationnel! sur le RRF , le FON pour Echolink il faut en plus configurer le choix 13 avec votre "indicatif" et mot de passe Echolink, le choix d'un proxy doit également être fait ( a finir d'écrire )
 
 
-2/ Configuration via le téléphone , la même configuration peut etre faite depuis un smatphone , il faut pour cela installé SSH Juice diponible sur le play store
+2/ Configuration via le téléphone , la même configuration peut être faite depuis un smatphone , il faut pour cela installé SSH Juice diponible sur le play store et que votre téléphone soit relié en wifi à la box.
 
-3/ configuration Wifi
-via le téléphone en partage de connexion il faut configurer le SSID en "ADMIN-SPOTNIK" et la clef en "0000000000" c'est a dire 10 x 0 , la connexion est automatique si ce réseau est disponible a porté ou via le menu ou encore en DTMF depuis un talkie , pour cela il faut envoyer la séquence "94#" depuis le talkie. 
+3/ configuration Wifi mobile
+via le téléphone en partage de connexion il faut configurer le SSID en "ADMIN-SPOTNIK" et la clef en "0000000000"  c'est a dire 10 x 0 sur le smartphone , la connexion est automatique si ce réseau est disponible a porté on peu l'activer également via le menu choix 6 ou encore en DTMF depuis un talkie , pour cela il faut envoyer la séquence "94#" depuis le talkie.
+
+4/ configuration d'un autre wifi ou autre réseau Ethernet
+pour cela utilisé le choix 7 du menu , vous arriver dans nmtui qui est l'interface "dialog" en mode console de Network Manager , il faut choisir "Activate a connexion" la liste des connexion disponible s'affiche , il suffit de clicker sur le réseau wifi et de rentrer la clef , puis de choisir "activate" dans le menu.
+
+Choisissez ensuite le "réseau" ou Protocol à activer, RRF ou FON pour les réseaux, EchoLink ou Free Radio Network.
+  
 
   
 
