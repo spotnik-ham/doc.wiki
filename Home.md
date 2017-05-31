@@ -13,14 +13,35 @@ Le hot-Spotnik version 1.0 est constitué d'un OrangePi 0 , d'une interface de m
 Chapitre 1/ configuration de base
 
 3 options:
-1/ se connecter sur la box a l'aide d'un cordon Ethernet
+1/
+Se connecter sur la box a l'aide d'un cordon Ethernet
 l'avantage de cette solution c'est que l'adresse IP est connue puisque qu'elle est statique 
 il faut installer un client SSH sur le pc du bureau pour pouvoir se "connecter" à Hot-Spotnik sur l'adresse 192.168.0.6 (freebox) ou 192.168.16 (orange , bouygues , sfr) 
 une fois connecté en root un écran noir apparaît et vous demande le "password" c'est le mot de passe : opi0
 
 la première chose à faire est de lancer le menu qui permets de configurer tout le hot-spotnik la commande est "svx" sans les guillemets 
 
-un écran bleu permets de sélectionner a l'aide des flèches du clavier l'opération que vous souhaiter réaliser .
+un écran bleu permets de sélectionner à l'aide des flèches du clavier l'opération que vous souhaiter réaliser.
+les 4 premiers choix permettent de re démarrer le hot-spotnik sur un des 4 "réseau" disponibles
+le 5 ème choix permets de voir le système tourner dans une console.
+mais avant cela il faut le configurer !
+
+les choix 6 et 7 permettent de configurer le réseau en Wifi soit via le Smartphone, j'y reviendrais soit en wifi.
+
+le choix 8 permets de régler la sortie audio l'entrée venant du TX se règle avec le bouton "volume" du TX 
+
+les choix de 9 à 13 permettent de configurer les différents mode de fonctionnement , rassurez vous tout est pré défini , il y a très peu de paramètres a rentrer dans les fichiers.
+ 
+les fichiers svxlink.xxx un seul paramètre est a modifié pour un fonctionnement de base , il s'agit de VOTRE indicatif.
+```
+##### Mettez votre CALL ##
+
+CALLSIGN=F5XYZ
+
+##########################
+```
+
+
   
 
  
