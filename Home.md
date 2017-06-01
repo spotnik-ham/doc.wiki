@@ -45,21 +45,22 @@ CALLSIGN=F5XYZ
 une fois ces configurations de base faite votre système est opérationnel! sur le RRF & le FON. Pour Echolink il faut en plus configurer le ModuleEchoLink.conf, choix 13 avec votre "indicatif", mot de passe Echolink, le choix d'un proxy doit également être fait si vous utilisez un Smartphone ou n'ouvrez pas les ports 5200 en tcp et 5198-5199 en udp sur la box( a finir d'écrire )
 
 
-### 2/ Configuration via le téléphone , la même configuration peut être faite depuis un smatphone , il faut pour cela installer un client SSH comme "Juice SSH" disponible sur le play store et que votre téléphone soit relié en wifi à la box.
+### 2/ Configuration via le téléphone:
+la même configuration peut être faite depuis un smartphone, il faut pour cela installer un client SSH comme "Juice SSH" et je vous conseille aussi un scanner de réseau comme "IP Tools" disponible sur le play store et que votre téléphone soit relié en wifi à la box.
 
-### 3/ configuration du Wifi mobile sur le Smartphone Partage de Connexion :
-sur le téléphone allez sur la configuration du partage de connexion, je vous conseille l'application "Portable Wifi Hotspot" disponible également sur le play store il FAUT configurer le SSID en "SPOTNIK" en MAJUSCULE et la clef wpa/psk en "0000000000"  c'est a dire 10 x 0. La connexion sera donc automatique si ce réseau est disponible et à portée. On peu l'activer également via le menu choix 6 ou encore en DTMF depuis un talkie , pour cela il faut envoyer la séquence "94#" depuis le talkie.
+### 3/ configuration du Wifi mobile sur le Smartphone, Partage de Connexion :
+Sur le téléphone allez sur la configuration du partage de connexion, je vous conseille l'application "Portable Wifi Hotspot" disponible également sur le play store il FAUT configurer le SSID en "SPOTNIK" en MAJUSCULE et la clef wpa/psk en "0000000000"  c'est a dire 10 x 0. La connexion sera donc automatique si ce réseau est disponible et à portée. On peu l'activer également via le menu choix 6 ou encore en DTMF depuis un talkie , pour cela il faut envoyer la séquence "94#" depuis le talkie.
 
 ### 4/ configuration d'un autre wifi ou autre réseau Ethernet:
 pour cela utilisé le choix 7 du menu , vous arriver dans "nmtui" qui est l'interface "dialog" en mode console du Network Manager , il faut choisir "Activate a connexion" la liste des connexion disponible s'affiche , il suffit de clicker sur le réseau wifi et de rentrer la clef, et de choisir "activate" dans le menu.
 
-### 5/ Choisissez ensuite le "réseaux radio" à activer, RRF(1), FON(2) FRN(3) ou EchoLink(4) dans le menu.
-
+### 5/ Choisissez ensuite le "réseaux radio" à activer:
+RRF(1), FON(2) FRN(3) ou EchoLink(4) dans le menu.
 pour les réseaux, EchoLink ou Free Radio Network, (3 & 4) ils nécessitent une configuration un peu plus poussé qui sera abordé dans le chapitre "Configuration Avancé", rassurez vous ce n'est pas insurmontable. Elles seront automatisés dans la version 1.1 du Hot-Spotnik.
 
-## Chaptire 2 / Utilisation courante
-
+## Chaptire 2 / Utilisation courante:
 3 cas de figure : par le menu en mode console, via la radio en DTMF, par l'application Web ou téléphone.
+
 ### 1/ via le menu
 l'usage le plus fréquent est le changement de réseaux , cela se fait simplement dans le menu , choix 1,2,3 ou 4.
 la visualisation du système en fonctionnement se fait par le choix 5 et permets également de passer un certain nombre de commandes au programme comme les "DTMF" expliqué plus bas.
