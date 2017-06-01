@@ -65,16 +65,21 @@ Chaptire 2 / Utilisation courante
 l'usage le plus fréquent est le changement de réseaux , cela se fait simplement dans le menu , choix 1,2,3 ou 4.
 la visualisation du système en fonction se fait par le choix 5 et permets également de passer un certain nombre de commandes au programme.
 
-2/ via la radio en DTMF
+2/ via la radio en DTMF, l'interface en ligne de commande , ou encore l'application graphique sur smartphone
 les choix principaux sont disponible via une séquence DTMF résumé ci-dessous:
 
-94# : force la connexion au Wifi du smartphone
-95# : re démarre le Network manager en cas de soucis
-96# : relance Hot-Spotnik sur le Réseau des Répeteurs Francophones
-97# : relance Hot-Spotnik sur le Réseau French Open Network
-98# : relance Hot-Spotnik sur le Free Radio Network
-99# : relance Hot-Spotnik sur le Réseau EchoLink
-
+* 94# : force la connexion au Wifi du smartphone
+* 95# : re démarre le Network manager en cas de soucis
+* 96# : relance Hot-Spotnik sur le Réseau des Répeteurs Francophones
+* 97# : relance Hot-Spotnik sur le Réseau French Open Network
+* 98# : relance Hot-Spotnik sur le Free Radio Network
+* 99# : relance Hot-Spotnik sur le Réseau EchoLink
+----------------
+les autres commandes DTMF utiles :
+* *51# : lit la météo aéronautique ,l'aéroport se configure dans /etc/spotnik/ModuleMetarInfo.conf
+* 0#   : aide 
+* #    : quite le module actif , par defaut c'est le "moniteur de propagation"
+* 10#  : Active le "moniteur de propagation"
 
 
 
