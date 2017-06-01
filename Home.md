@@ -79,7 +79,7 @@ les autres commandes DTMF utiles :
 * *51# : lit la météo aéronautique ,l'aéroport se configure dans /etc/spotnik/ModuleMetarInfo.conf
 * 0#   : aide 
 
-*``` #    : quite le module actif , par defaut c'est le "moniteur de propagation"```
+* ``` #    : quite le module actif , par defaut c'est le "moniteur de propagation"```
 * 10#  : Active le "moniteur de propagation"
 * 1#   : Active le "module perroquet"
 * 2#   : Active le "module Echolink" ( seulement dans réseau EchoLink )
