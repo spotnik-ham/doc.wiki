@@ -68,12 +68,13 @@ la visualisation du système en fonction se fait par le choix 5 et permets égal
 2/ via la radio en DTMF
 les choix principaux sont disponible via une séquence DTMF résumé ci-dessous:
 
-94# -> force la connexion au Wifi du smartphone
-95# -> re démarre le Network manager en cas de soucis
-96# -> relance Hot-Spotnik sur le Réseau des Répeteurs Francophones
-97# -> relance Hot-Spotnik sur le Réseau French Open Network
-98# -> relance Hot-Spotnik sur le Free Radio Network
-99# -> relance Hot-Spotnik sur le Réseau EchoLink
+94# : force la connexion au Wifi du smartphone
+95# : re démarre le Network manager en cas de soucis
+96# : relance Hot-Spotnik sur le Réseau des Répeteurs Francophones
+97# : relance Hot-Spotnik sur le Réseau French Open Network
+98# : relance Hot-Spotnik sur le Free Radio Network
+99# : relance Hot-Spotnik sur le Réseau EchoLink
+
 
 
 
