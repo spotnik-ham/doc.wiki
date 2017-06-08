@@ -68,6 +68,7 @@ la visualisation du système en fonctionnement se fait par le choix 5 et permets
 ### 2/ via la radio en DTMF: 
 les choix principaux sont disponible via une séquence DTMF résumé ci-dessous:
 
+* 93# : Annonce l'adresse IP du spotnik via la radio
 * 94# : force la connexion au Wifi "SPOTNIK" du smartphone 
 * 95# : re démarre le Network manager en cas de soucis
 * 96# : relance Hot-Spotnik sur le Réseau des Répéteurs Francophones
