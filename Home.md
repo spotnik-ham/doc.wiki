@@ -11,21 +11,28 @@ pourquoi le nom Hot-Spotnik ? c'est venu d'un délire entre mon fils Sonny , dé
 Le spotnik version 1.0 est constitué d'un OrangePi 0 , d'une interface de ma conception et a été simplifié a l’extrême dans sa configuration , quelques paramètres à rentrer comme l'indicatif , le type de détection pour la réception , le mot de passe EchoLink , une adresse mail et son mot de passe pour le moniteur de propagation et c'est a peu près tout.
 
 ## Chapitre 1/ configuration de base
+Connecter le spotnik sur la box à l'aide d'un cordon Ethernet et allumé le tx du spotnik ainsi qu'un talkie à coté. Envoyer 93# en DTMF pour connaitre l'adresse IP qui sera lue par la radio , par exemple 192.168.0.11
 
-3 options:
-### 1/ Se connecter sur la box à l'aide d'un cordon Ethernet
-l'avantage de cette solution c'est que l'adresse IP est connue puisque qu'elle est statique 
-il faut installer un client SSH sur le pc du bureau pour pouvoir se "connecter" à spotnik sur l'adresse 192.168.0.6 (freebox) ou 192.168.16 (orange , bouygues , sfr) 
-une fois connecté en root un écran noir apparaît et vous demande le "password" c'est le mot de passe : spotnik
+l'avantage de cette solution c'est que l'adresse IP est lue par la radio et donc immédiatement connue.
+Il est possible d'utilisez un scanner de port et de "chercher le spotnik" ce choix avancé n'est pas documenté ici reporter vous a la documentation du scanner de port.
 
-la première chose à faire est de lancer le menu qui permets de configurer tout le spotnik la commande est "spotnik" sans les guillemets 
+3 options pour la configuration de base:
+### 1/ La solution la plus simple:
+se connecter sur l'adresse IP http://192.168.0.11 avec un navigateur web, dans mon exemple ( utilisez la valeur lue par la radio !! )
+
+Allez sur l'onglet configuration et remplissez les champs Indicatifs , mot de passe etc ...
+
+### 2/ Méthode "Old School": 
+il faut installer un client SSH sur le pc du bureau pour pouvoir se "connecter" à spotnik sur l'adresse IP lue précédement. Une fois connecté en root, mot de passe un écran noir apparaît et vous demande le "password" c'est le mot de passe :  rentrez simplement "spotnik" sans les guillemets
+
+la première chose à faire est de lancer le menu qui permets de configurer tout le spotnik la commande est "spotnik" ou "spot" sans les guillemets 
 
 un écran bleu permets de sélectionner à l'aide des flèches du clavier l'opération que vous souhaiter réaliser.
 les 4 premiers choix permettent de re démarrer le hot-spotnik sur un des 4 "réseau" disponibles
 le 5 ème choix permets de voir le système tourner dans une console.
 mais avant cela il faut le configurer !
 
-les choix 6 et 7 permettent de configurer le réseau en Wifi soit via le Smartphone, j'y reviendrais soit en wifi.
+les choix 6 et 7 permettent de configurer le réseau en Wifi soit via le Smartphone, j'y reviendrais, soit en wifi.
 
 le choix 8 permets de régler la sortie audio l'entrée venant du TX se règle avec le bouton "volume" du TX 
 
@@ -37,19 +44,22 @@ c'est un éditeur tout simple comme n'importe lequel...
 
 CALLSIGN=F5XYZ
 
-une fois ces configurations de base faite votre système est opérationnel! sur le RRF & le FON. Pour Echolink il faut en plus configurer le ModuleEchoLink.conf, choix 13 avec votre "indicatif", mot de passe Echolink, le choix d'un proxy doit également être fait si vous utilisez un Smartphone ou n'ouvrez pas les ports 5200 en tcp et 5198-5199 en udp sur la box, le choix (18) du menu permets de configurer le proxy en automatique.
+une fois ces configurations de base faite votre système est opérationnel! sur le RRF & le FON. Pour Echolink il faut en plus configurer le ModuleEchoLink.conf, choix 13 avec votre "indicatif", mot de passe Echolink, le choix d'un proxy doit également être fait si vous utilisez un Smartphone ou n'ouvrez pas les ports 5200 en tcp et 5198-5199 en udp sur la box, le choix (18) du menu permets de configurer le proxy en automatique, attention c'est relativement long.
 
 
-### 2/ Configuration via le téléphone , trouver l'adresse IP:
-la même configuration peut être faite depuis un smartphone, il faut pour cela installer un client SSH comme "Juice SSH" , Pour connaitre l'adresse IP de votre spotnik une fois la radio , et le spotnik allumé après l'écoute du message "Moniteur de Propagation" il suffit d'envoyer 93# en DTMF , l'adresse ip sera lue par votre radio. 
+### 3/ Configuration via le téléphone:
+Tout dabord , il faut configurer le "hotspot wifi" sur le Smartphone, Partage de Connexion :
+Sur le téléphone allez sur la configuration du partage de connexion, je vous conseille l'application "Portable Wifi Hotspot" disponible également sur le play store il FAUT configurer le SSID en "SPOTNIK" en MAJUSCULE et la clef wpa/psk en "0000000000"  c'est a dire 10 x 0. La connexion sera donc automatique si ce réseau est disponible et à portée.
+On l'active en envoyant la séquence "94#" depuis le talkie.
+tapez comme précédemment "93#" pour connaitre l'adresse IP
 
-### 3/ configuration du Wifi mobile sur le Smartphone, Partage de Connexion :
-Sur le téléphone allez sur la configuration du partage de connexion, je vous conseille l'application "Portable Wifi Hotspot" disponible également sur le play store il FAUT configurer le SSID en "SPOTNIK" en MAJUSCULE et la clef wpa/psk en "0000000000"  c'est a dire 10 x 0. La connexion sera donc automatique si ce réseau est disponible et à portée. On peu l'activer également via le menu choix 6 ou encore en DTMF depuis un talkie , pour cela il faut envoyer la séquence "94#" depuis le talkie.
+reprenez les options 1 et 2 pour voir comment faire pour configurer le spotnik.
+un client SSH comme "Juice SSH" est un bon choix sur le smartphone.
 
-### 4/ configuration d'un autre wifi ou autre réseau Ethernet:
+### Configuration d'un autre wifi ou autre réseau Ethernet:
 pour cela utilisé le choix 7 du menu , vous arriver dans "nmtui" qui est l'interface "dialog" en mode console du Network Manager , il faut choisir "Activate a connexion" la liste des connexion disponible s'affiche , il suffit de clicker sur le réseau wifi et de rentrer la clef, et de choisir "activate" dans le menu.
 
-### 5/ Choisissez ensuite le "réseau radio" à activer:
+### Choisissez ensuite le "réseau radio" à activer:
 RRF(1), FON(2) FRN(3) ou EchoLink(4) dans le menu.
 pour le réseaux, EchoLink il faut aussi lancer le script (18) de récupération du proxy. Pour le Free Radio Network, (4) il nécessite une configuration manuelle.Elle sera automatisé dans la version 1.1 du spotnik.
 
@@ -89,7 +99,17 @@ Pour les autres commandes reportez vous à la documentation de SvxLink.
 dans l'application "web" spotnik accessible l'onglet "keypad" vous permets de passer des commande pseudo DTMF au spotnik.
 
 ## Chapitre 3:
-Application "Web" ou "Mobile" spotnik , l'application est accessible via le port http du spotnik , c'est a dire une fois son adresse IP connue grâce à la commande 93# en DTMF par exemple, il faut taper http://192.168.X.X 
+Un serveur "Web" tourne sur le spotnik , l'application est accessible via le port http du spotnik , c'est a dire une fois son adresse IP connue grâce à la commande 93# en DTMF, il faut taper http://192.168.X.X dans un navigateur.
+
+Le 1er ecran "home" montre le réseau qu'on utilise et dans le cas du FON ou RRF les station connecté via le protocole SvxReflector, il permets aussi de changer de réseau entre les 4 choix proposé actuellement ( RRF FON Free Radio Network et EchoLink )
+
+le 2eme ecran "Keypad" permets de passer des commandes utiles au spotnik , comme les changements de réseau , la météo , forcer la connexion wifi au hotspot du smartphone ...
+
+le 3eme ecran "Configuration" permets comme son nom l'indique de configurer votre spotnik , le mode de détection , l'indicatif , les mots de passe éventuels.
+
+le 4eme ecran "status" permets de voir les éléments principaux du spotnik, adresse IP , température, mémoire utilisé etc ...
+
+le 5eme ecran "Admin" permets de rebooter le spotnik , l’arrêter proprement ou de relancer SvxLink sur le réseau précédemment choisi. 
     
 
   
