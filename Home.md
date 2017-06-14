@@ -74,6 +74,7 @@ les choix principaux sont disponible via une séquence DTMF résumé ci-dessous:
 les autres commandes DTMF utiles :
 * *51# : lit la météo aéronautique ,l'aéroport se configure dans /etc/spotnik/ModuleMetarInfo.conf
 * 0#   : aide 
+* ``` *    : donne les informations sur le spotnik ```
 
 * ``` #    : quitte le module actif , par défaut c'est le "moniteur de propagation"```
 * 10#  : Active le "moniteur de propagation"
