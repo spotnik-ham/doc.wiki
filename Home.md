@@ -18,7 +18,7 @@ Il est possible d'utilisez un scanner de port et de "chercher le spotnik" ce cho
 
 3 options pour la configuration de base:
 ### 1/ La solution la plus simple:
-se connecter sur l'adresse IP https://192.168.0.11 avec un navigateur web, il faut passer outre le certificat dans le navigateur, ( utilisez la valeur lue par la radio !! )
+se connecter sur l'adresse IP https://192.168.x.x avec un navigateur web, il faut passer outre le certificat dans le navigateur, ( utilisez la valeur lue par la radio !! )
 
 Allez sur l'onglet configuration et remplissez les champs Indicatifs , mot de passe etc ...
 
