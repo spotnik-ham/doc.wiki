@@ -18,12 +18,12 @@ Il est possible d'utilisez un scanner de port et de "chercher le spotnik" ce cho
 
 3 options pour la configuration de base:
 ### 1/ La solution la plus simple:
-se connecter sur l'adresse IP http://192.168.0.11 avec un navigateur web, dans mon exemple ( utilisez la valeur lue par la radio !! )
+se connecter sur l'adresse IP https://192.168.0.11 avec un navigateur web, il faut passer outre le certificat dans le navigateur, ( utilisez la valeur lue par la radio !! )
 
 Allez sur l'onglet configuration et remplissez les champs Indicatifs , mot de passe etc ...
 
 ### 2/ Méthode "Old School": 
-il faut installer un client SSH sur le pc du bureau pour pouvoir se "connecter" à spotnik sur l'adresse IP lue précédement. Une fois connecté en root, mot de passe un écran noir apparaît et vous demande le "password" c'est le mot de passe :  rentrez simplement "spotnik" sans les guillemets
+il faut installer un client SSH sur le pc du bureau pour pouvoir se "connecter" à spotnik sur l'adresse IP lue précédemment. Une fois connecté en root, mot de passe un écran noir apparaît et vous demande le "password" c'est le mot de passe :  rentrez simplement "spotnik" sans les guillemets
 
 la première chose à faire est de lancer le menu qui permets de configurer tout le spotnik la commande est "spotnik" ou "spot" sans les guillemets 
 
@@ -57,7 +57,7 @@ reprenez les options 1 et 2 pour voir comment faire pour configurer le spotnik.
 un client SSH comme "Juice SSH" est un bon choix sur le smartphone.
 
 ### Configuration d'un autre wifi ou autre réseau Ethernet:
-pour cela utilisé le choix 7 du menu , vous arriver dans "nmtui" qui est l'interface "dialog" en mode console du Network Manager , il faut choisir "Activate a connexion" la liste des connexion disponible s'affiche , il suffit de clicker sur le réseau wifi et de rentrer la clef, et de choisir "activate" dans le menu.
+pour cela utilisé le choix 7 du menu , vous arriver dans "nmtui" qui est l'interface "dialog" en mode console du Network Manager, il faut choisir "Activate a connexion" la liste des connexion disponible s'affiche , il suffit de clicker sur le réseau wifi et de rentrer la clef, et de choisir "activate" dans le menu.
 
 ### Choisissez ensuite le "réseau radio" à activer:
 RRF(1), FON(2) FRN(3) ou EchoLink(4) dans le menu.
@@ -92,14 +92,15 @@ les autres commandes DTMF utiles :
 * 2#   : Active le "module Echolink" ( seulement dans réseau EchoLink )
 * 5#   : Active le "module Metar Information" Info météo.
 * 7#   : Active le "module FRN" ( seulement dans réseau FRN )
- 
+
+un aide mémoire est présent dans le menu "keypad" de l'application web. 
 Pour les autres commandes reportez vous à la documentation de SvxLink.
 
 ### 3/ Via l'interface Web ou le Smartphone.
 dans l'application "web" spotnik accessible l'onglet "keypad" vous permets de passer des commande pseudo DTMF au spotnik.
 
 ## Chapitre 3:
-Un serveur "Web" tourne sur le spotnik , l'application est accessible via le port http du spotnik , c'est a dire une fois son adresse IP connue grâce à la commande 93# en DTMF, il faut taper http://192.168.X.X dans un navigateur.
+Un serveur "Web" tourne sur le spotnik , l'application est accessible via le port https du spotnik, c'est a dire une fois son adresse IP connue grâce à la commande 93# en DTMF, il faut taper https://192.168.X.X dans un navigateur, et passé outre le certificat de sécurité.
 
 Le 1er ecran "home" montre le réseau qu'on utilise et dans le cas du FON ou RRF les station connecté via le protocole SvxReflector, il permets aussi de changer de réseau entre les 4 choix proposé actuellement ( RRF FON Free Radio Network et EchoLink )
 
@@ -112,6 +113,7 @@ le 4eme ecran "status" permets de voir les éléments principaux du spotnik, adr
 le 5eme ecran "Admin" permets de rebooter le spotnik , l’arrêter proprement ou de relancer SvxLink sur le réseau précédemment choisi. 
     
 
+to be continue ....
   
 
  
