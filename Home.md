@@ -49,8 +49,8 @@ une fois ces configurations de base faite votre système est opérationnel! sur 
 
 ### 3/ Configuration via le téléphone:
 
-2 possibilités :
-***
+**2 possibilités :**
+
  
 **via usb :** connectez un câble usb entre le spotnik et le téléphone , l'avantage c'est que le téléphone est aussi rechargé via le spotnik la connexion est direct entre les 2.
 tapez comme précédemment "93#" pour connaitre l'adresse IP
@@ -105,6 +105,8 @@ Pour les autres commandes reportez vous à la documentation de SvxLink.
 
 ### 3/ Via l'interface Web ou le Smartphone.
 dans l'application "web" spotnik accessible l'onglet "keypad" vous permets de passer des commande pseudo DTMF au spotnik.
+
+
 
 ## Chapitre 3:
 Un serveur "Web" tourne sur le spotnik , l'application est accessible via le port https du spotnik, c'est a dire une fois son adresse IP connue grâce à la commande 93# en DTMF, il faut taper https://192.168.X.X dans un navigateur, et passé outre le certificat de sécurité.
