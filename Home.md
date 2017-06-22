@@ -48,7 +48,10 @@ une fois ces configurations de base faite votre système est opérationnel! sur 
 
 
 ### 3/ Configuration via le téléphone:
+
 2 possibilités :
+***
+ 
 **via usb :** connectez un câble usb entre le spotnik et le téléphone , l'avantage c'est que le téléphone est aussi rechargé via le spotnik la connexion est direct entre les 2.
 tapez comme précédemment "93#" pour connaitre l'adresse IP
 
