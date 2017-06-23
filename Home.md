@@ -47,12 +47,12 @@ CALLSIGN=F5XYZ
 une fois ces configurations de base faite votre système est opérationnel! sur le RRF & le FON. Pour Echolink il faut en plus configurer le ModuleEchoLink.conf, choix 13 avec votre "indicatif", mot de passe Echolink, le choix d'un proxy doit également être fait si vous utilisez un Smartphone ou n'ouvrez pas les ports 5200 en tcp et 5198-5199 en udp sur la box, le choix (18) du menu permets de configurer le proxy en automatique, attention c'est relativement long.
 
 
-### 3/ Configuration via le téléphone:
+### 3/ Configuration via le Smartphone:
 
 **2 possibilités :**
 
  
-**via usb :** connectez un câble usb entre le spotnik et le téléphone , l'avantage c'est que le téléphone est aussi rechargé via le spotnik la connexion est direct entre les 2.
+**via usb :** connectez un câble usb entre le spotnik et le téléphone, l'avantage c'est que le téléphone est aussi rechargé via le spotnik, sur le téléphone activer le partage de connexion via USB, la connexion est direct entre les 2.
 tapez comme précédemment "93#" pour connaitre l'adresse IP
 
 reprenez les options 1 et 2 pour voir comment faire pour configurer le spotnik.
