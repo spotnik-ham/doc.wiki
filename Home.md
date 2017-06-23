@@ -55,6 +55,10 @@ une fois ces configurations de base faite votre système est opérationnel! sur 
 **via usb :** connectez un câble usb entre le spotnik et le téléphone , l'avantage c'est que le téléphone est aussi rechargé via le spotnik la connexion est direct entre les 2.
 tapez comme précédemment "93#" pour connaitre l'adresse IP
 
+reprenez les options 1 et 2 pour voir comment faire pour configurer le spotnik.
+pour le choix "old school" un client SSH comme "Juice SSH" est un bon choix sur le smartphone.
+
+
 **en wifi :** Tout d'abord , il faut configurer le "hotspot wifi" sur le Smartphone, Partage de Connexion :
 Sur le téléphone allez sur la configuration du partage de connexion, je vous conseille l'application "Portable Wifi Hotspot" disponible également sur le play store il FAUT configurer le SSID en "SPOTNIK" en MAJUSCULE et la clef wpa/psk en "0000000000"  c'est a dire 10 x 0. La connexion sera donc automatique si ce réseau est disponible et à portée.
 On l'active en envoyant la séquence "94#" depuis le talkie.
@@ -63,12 +67,12 @@ tapez comme précédemment "93#" pour connaitre l'adresse IP
 reprenez les options 1 et 2 pour voir comment faire pour configurer le spotnik.
 pour le choix "old school" un client SSH comme "Juice SSH" est un bon choix sur le smartphone.
 
-### Configuration d'un autre wifi ou autre réseau Ethernet:
+### Configuration d'un autre wifi ou autre réseau Ethernet en mode console:
 pour cela utilisé le choix 7 du menu , vous arriver dans "nmtui" qui est l'interface "dialog" en mode console du Network Manager, il faut choisir "Activate a connexion" la liste des connexion disponible s'affiche , il suffit de clicker sur le réseau wifi et de rentrer la clef, et de choisir "activate" dans le menu.
 
 ### Choisissez ensuite le "réseau radio" à activer:
 RRF(1), FON(2) FRN(3) ou EchoLink(4) dans le menu.
-pour le réseaux, EchoLink il faut aussi lancer le script (18) de récupération du proxy. Pour le Free Radio Network, (4) il nécessite une configuration manuelle.Elle sera automatisé dans la version 1.1 du spotnik.
+pour le réseaux, EchoLink il faut aussi lancer le script (18) de récupération du proxy. Pour le Free Radio Network, (4) il nécessite une configuration manuelle. Elle sera automatisé dans la version 1.1 du spotnik.
 
 ## Chapitre 2 / Utilisation courante:
 3 cas de figure : par le menu en mode console, via la radio en DTMF, par l'application Web ou téléphone.
