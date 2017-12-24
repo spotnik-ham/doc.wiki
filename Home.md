@@ -126,8 +126,27 @@ le 4eme ecran "status" permets de voir les éléments principaux du spotnik, adr
 le 5eme ecran "Admin" permets de rebooter le spotnik , l’arrêter proprement ou de relancer SvxLink sur le réseau précédemment choisi. 
     
 
-to be continue ....
   
+Pour commander des CI ou des interfaces Spotnik , c'est ici reportez vous a la page https://f5nlg.wordpress.com/2016/01/06/svx-boutique/ pour les descriptions.
+
+<form action="https://www.paypal.com/cgi-bin/webscr" method="post" target="_top">
+<input type="hidden" name="cmd" value="_s-xclick">
+<input type="hidden" name="hosted_button_id" value="CJUKQEWC4NS7E">
+<table>
+<tr><td><input type="hidden" name="on0" value="options Spotnik">options Spotnik</td></tr><tr><td><select name="os0">
+	<option value="CI seul">CI seul €5,70 EUR</option>
+	<option value="kit interface beta">kit interface beta €16,70 EUR</option>
+	<option value="kit interface delta">kit interface delta €36,70 EUR</option>
+	<option value="interface beta monté">interface beta monté €26,70 EUR</option>
+	<option value="interface delta monté">interface delta monté €51,70 EUR</option>
+	<option value="spotnik Beta monté">spotnik Beta monté €70,00 EUR</option>
+	<option value="spotnik Delta monté">spotnik Delta monté €90,00 EUR</option>
+</select> </td></tr>
+</table>
+<input type="hidden" name="currency_code" value="EUR">
+<input type="image" src="https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_buynowCC_LG.gif" border="0" name="submit" alt="PayPal, le réflexe sécurité pour payer en ligne">
+<img alt="" border="0" src="https://www.paypalobjects.com/fr_FR/i/scr/pixel.gif" width="1" height="1">
+</form>
 
  
 
