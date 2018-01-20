@@ -39,10 +39,10 @@ le choix 8 permets de régler la sortie audio l'entrée venant du TX se règle a
 les choix de 9 à 13 permettent de configurer les différents mode de fonctionnement , rassurez vous tout est pré défini , il y a très peu de paramètres a rentrer dans les fichiers.
  
 les fichiers svxlink.xxx un seul paramètre est a modifié pour un fonctionnement de base , il s'agit de VOTRE indicatif que vous allez trouver dans les 4 fichiers svxlink.echo, svxlink.rrf,svxlink.frn,svxlink.fon
-il suffit de remplacer F5XYZ par votre indicatif. de faire F2 pour enregistrer et F10 pour revenir au menu .
+il suffit de remplacé 5P07NIK par votre indicatif. de faire F2 pour enregistrer et F10 pour revenir au menu .
 c'est un éditeur tout simple comme n'importe lequel...
 
-CALLSIGN=F5XYZ
+CALLSIGN=5P07NIK
 
 une fois ces configurations de base faite votre système est opérationnel! sur le RRF & le FON. Pour Echolink il faut en plus configurer le ModuleEchoLink.conf, choix 13 avec votre "indicatif", mot de passe Echolink, le choix d'un proxy doit également être fait si vous utilisez un Smartphone ou n'ouvrez pas les ports 5200 en tcp et 5198-5199 en udp sur la box, le choix (18) du menu permets de configurer le proxy en automatique, attention c'est relativement long.
 
