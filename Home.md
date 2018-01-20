@@ -60,7 +60,7 @@ pour le choix "old school" un client SSH comme "Juice SSH" est un bon choix sur 
 
 
 **en wifi :** Tout d'abord , il faut configurer le "hotspot wifi" sur le Smartphone, Partage de Connexion :
-Sur le téléphone allez sur la configuration du partage de connexion, je vous conseille l'application "Portable Wifi Hotspot" disponible également sur le play store il FAUT configurer le SSID en "SPOTNIK" en MAJUSCULE et la clef wpa/psk en "0000000000"  c'est a dire 10 x 0. La connexion sera donc automatique si ce réseau est disponible et à portée.
+Sur le téléphone allez sur la configuration du partage de connexion, je vous conseille l'application "Portable Wifi Hotspot" disponible également sur le play store il FAUT configurer le SSID en "ADMIN-OPI0" en MAJUSCULE et la clef wpa/psk en "0000000000"  c'est a dire 10 x 0. La connexion sera donc automatique si ce réseau est disponible et à portée.
 On l'active en envoyant la séquence "94#" depuis le talkie.
 tapez comme précédemment "93#" pour connaitre l'adresse IP
 
