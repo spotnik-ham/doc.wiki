@@ -1,6 +1,6 @@
 ### Documentation de spotnik V1.7!
 
-Le potnik est un hot-spot radio amateur ou un Link qui permets d'interconnecter différents systèmes radio entre eux en analogique. 
+Le spotnik est un hot-spot radio amateur ou un Link qui permets d'interconnecter différents systèmes radio entre eux en analogique. 
 3 protocoles sont supporté EchoLink, Free Radio Network et SvxReflector.
 EchoLink est le plus ancien, il utilise le codec GSM, Free Radio Network utilise du Speex , et enfin SvxReflector utilise de l'Opus, un des meilleurs codecs aujourd'hui.
 
