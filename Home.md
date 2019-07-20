@@ -1,4 +1,6 @@
-### Documentation de spotnik V1.9!
+### Documentation de spotnik V2.0 !
+
+La nouveauté de la V2.0 est que nous suivont maintenant les évolutions de SVXLINK , il a fallu modifié les serveurs pour que cela soit conforme au souhait d'avoir un système "ouvert".
 
 Le spotnik est un hot-spot radio amateur ou un Link qui permets d'interconnecter différents systèmes radio entre eux en analogique. 
 3 protocoles sont supporté EchoLink, Free Radio Network et SvxReflector.
@@ -8,7 +10,7 @@ Le coeur du Système est SvxLink qui offre une multitudes de modules et de fonct
 
 Pourquoi le nom spotnik ? c'est venu d'un délire entre mon fils Sonny , développeur initial de l'application GUI , et moi spot - spoutnik = spotnik ;)
 
-Le spotnik version 1.9 est constitué d'un OrangePi 0, d'une interface de ma conception et a été simplifié a l’extrême dans sa configuration, quelques paramètres à rentrer comme l'indicatif, le type de détection pour la réception, le mot de passe EchoLink, une adresse mail et son mot de passe pour le moniteur de propagation et c'est a peu près tout.
+Le spotnik version 2.0 est constitué d'un OrangePi 0, d'une interface de ma conception et a été simplifié a l’extrême dans sa configuration, quelques paramètres à rentrer comme l'indicatif, le type de détection pour la réception, le mot de passe EchoLink, une adresse mail et son mot de passe pour le moniteur de propagation et c'est a peu près tout.
 
 ## Chapitre 1/ configuration de base
 Connecter le spotnik sur la box à l'aide d'un cordon Ethernet et allumé le tx du spotnik ainsi qu'un talkie à coté. Envoyer 93# en DTMF pour connaitre l'adresse IP qui sera lue par la radio , par exemple 192.168.0.11
@@ -25,19 +27,19 @@ Allez sur l'onglet configuration et remplissez les champs Indicatifs , mot de pa
 ### 2/ Méthode "Old School": 
 il faut installer un client SSH sur le pc du bureau pour pouvoir se "connecter" au spotnik sur l'adresse IP lue précédemment. Une fois connecté en root, mot de passe un écran noir apparaît et vous demande le "password" c'est le mot de passe : rentrez simplement "spotnik" sans les guillemets rien n’apparaît pas pendant qu'on le tape.
 
-la première chose à faire est de lancer le menu qui permets de configurer tout le spotnik la commande est "spotnik" ou "spot" sans les guillemets 
+la première chose à faire est de lancer le menu qui permets de configurer tout le spotnik la commande est "spot" sans les guillemets 
 
 un écran bleu permets de sélectionner à l'aide des flèches du clavier l'opération que vous souhaiter réaliser.
-les 8 premiers choix permettent de re démarrer le spotnik sur un des 3 "réseau" RRF,FON,EchoLink disponibles ou des 4 salons à thèmes
-le 9 ème choix permets de voir le système tourner dans une console.
+les 9 premiers choix permettent de re démarrer le spotnik sur un des 3 "réseau" RRF,FON,EchoLink disponibles ou des 4 salons à thèmes
+le 10 ème choix permets de voir le système tourner dans une console.
 mais avant cela il faut le configurer !
 
-les choix 10 permet de configurer le réseau en Wifi soit via le Smartphone, j'y reviendrais, soit en wifi.
+les choix 11 permets de configurer le réseau en Wifi soit via le Smartphone, j'y reviendrais.
 
-le choix 11 permets de régler la sortie audio l'entrée venant du TX se règle avec le bouton "volume" du TX selon le type de branchement effectué.
+le choix 12 permets de régler la sortie audio l'entrée venant du TX se règle avec le bouton "volume" du TX selon le type de branchement effectué.
 
-les choix 12,14,14 permettent de configurer les différents fichiers de configuration du spotnik 
-le choix 12 "Editer Svxlink.cfg pour les reflectors" s'occupe des 2 réseau majeurs RRF et FON ainsi que des 4 salons. 
+les choix 13,14,15 permettent de configurer les différents fichiers de configuration du spotnik 
+le choix 13 "Editer Svxlink.cfg pour les reflectors" s'occupe des 2 réseau majeurs RRF et FON ainsi que des 4 salons. 
 le choix 14 "Editer Svxlink.echo pour EchoLink" correspond au fichier de configuration de la partie radio d'EchoLink. 
 le choix 15 "Editer ModuleEchoLink.conf" correspond au fichier de connexion au réseau Echolink.
  
@@ -47,7 +49,7 @@ c'est un éditeur tout simple comme n'importe lequel...
 
 CALLSIGN=5P07N1K
 
-une fois cette configuration de base faite votre système est opérationnel! sur le RRF ,le FON et les 4 salons . Pour Echolink il faut en plus configurer le ModuleEchoLink.conf, choix 15 avec votre "indicatif", mot de passe Echolink, le choix d'un proxy doit également être fait si vous utilisez un Smartphone ou n'ouvrez pas les ports 5200 en tcp et 5198-5199 en udp sur votre box, le choix (18) du menu permets de configurer le proxy en automatique, attention c'est relativement long et ça ne marche pas a chaque fois.
+une fois cette configuration de base faite votre système est opérationnel! sur le RRF ,le FON et les 4 salons . Pour Echolink il faut en plus configurer le ModuleEchoLink.conf, choix 15 avec votre "indicatif", mot de passe Echolink, le choix d'un proxy doit également être fait si vous utilisez un Smartphone ou n'ouvrez pas les ports 5200 en tcp et 5198-5199 en udp sur votre box.
 
 
 ### 3/ Configuration via le Smartphone:
@@ -55,7 +57,7 @@ une fois cette configuration de base faite votre système est opérationnel! sur
 **2 possibilités :**
 
  
-**via usb :** connectez un câble usb entre le spotnik et le téléphone, l'avantage c'est que le téléphone est aussi rechargé par le spotnik, sur le téléphone activer le partage de connexion via USB, la connexion est direct entre les 2.
+**via usb :** connectez un câble usb entre le spotnik et le téléphone, l'avantage c'est que le téléphone est aussi rechargé par le spotnik, sur le téléphone, activez le partage de connexion via USB, la connexion est direct entre les 2.
 tapez comme précédemment "93#" pour connaitre l'adresse IP
 
 reprenez les choix 1 et 2 pour voir comment faire pour configurer le spotnik.
@@ -88,14 +90,15 @@ les choix principaux sont disponible via une séquence DTMF résumé ci-dessous:
 
 * 93# : Annonce l'adresse IP du spotnik via la radio
 * 94# : force la connexion au point d'accès Wifi "SPOTNIK"  
-* 95# : Mode Autonome non connecté a un réseau ou salon
+* 95# : Mode Autonome et relais Perroquet
 * 96# : relance le spotnik sur le "Réseau des Répéteurs Francophones"
 * 97# : relance le spotnik sur le "French Open Network"
 * 98# : relance le spotnik sur le "Salon Technique"
-* 99# : relance le spotnik sur le "Salon Urgence"
-* 100#: relance le spotnik sur le "Salon SSTV"
-* 101#: relance le spotnik sur le "Salon Codec2"
-* 102#: relance le Spotnik sur le "réseau EchoLink"
+* 99# : relance le spotnik sur le "Salon International"
+* 100#: relance le spotnik sur le "Salon Bavardage"
+* 101#: relance le spotnik sur le "Salon Local"
+* 102#: relance le spotnik sur le "Salon Satellite"
+* 103#: relance le Spotnik sur le "réseau EchoLink"
 ----------------
 les autres commandes DTMF utiles :
 * *51# : lit la météo aéronautique ,l'aéroport se configure dans /etc/spotnik/ModuleMetarInfo.conf
@@ -103,7 +106,7 @@ les autres commandes DTMF utiles :
 * ``` *    : donne les informations sur le spotnik ```
 
 * ``` #    : quitte le module actif , par défaut c'est le "moniteur de propagation"```
-* 10#  : Active le "moniteur de propagation", ce qui donne le beep beep .
+* 10#  : Active le "moniteur de propagation", ce qui donne le "K" .
 * 1#   : Active le "module perroquet"
 * 2#   : Active le "module Echolink" ( seulement dans réseau EchoLink )
 * 5#   : Active le "module Metar Information" Info météo.
@@ -123,7 +126,7 @@ Le 1er ecran "home" montre le réseau qu'on utilise et dans le cas du FON RRF ou
 
 le 2eme ecran "Keypad" permets de passer des commandes utiles au spotnik , comme les changements de réseau , la météo , forcer la connexion wifi au hotspot du smartphone ...
 
-le 3eme ecran "Configuration" permets comme son nom l'indique de configurer votre spotnik , le mode de détection squelch, l'indicatif, les mots de passe éventuels. La configuration est limité dans cet écran , pour des configurations plus avancés il faut aller dans le menu "spot" en ssh.
+le 3eme ecran "Configuration" permets comme son nom l'indique de configurer votre spotnik , le mode de détection squelch, l'indicatif, les mots de passe éventuels, Le Wifi, La fréquence du module SA818 La configuration est limité dans cet écran , pour des configurations plus avancés il faut aller dans le menu "spot" en ssh.
 
 le 4eme ecran "status" permets de voir les éléments principaux du spotnik, adresse IP , température, mémoire utilisé etc ...
 
