@@ -107,8 +107,8 @@ les autres commandes DTMF utiles :
 * 1   : Active le "module perroquet"
 * 2   : Active le "module Echolink" ( seulement dans réseau EchoLink )
 * 5   : Active le "module Metar Information" Info météo.
-*1000 : Reboot le spotnik 
-*1001 : Arrête le spotnik
+* 1000 : Reboot le spotnik 
+* 1001 : Arrête le spotnik
 
 **c'est 2 dernière commandes sont a supprimer dans le cas d'un link ou d'un relais ...**
 
