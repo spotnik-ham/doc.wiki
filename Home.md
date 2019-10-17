@@ -25,15 +25,15 @@ se connecter sur l'adresse IP http://192.168.x.x avec un navigateur web, ( utili
 
 Allez sur l'onglet configuration et remplissez les champs Indicatifs , mot de passe etc ...
 
-une fois cette configuration de base faite votre système est opérationnel! sur le RRF ,le FON et les 7 salons .
+une fois cette configuration de base faite votre système est opérationnel sur le RRF,le FON et les 6 salons .
 
 ### 2/ Méthode "Old School" et avancée : 
 il faut installer un client SSH sur le pc du bureau pour pouvoir se "connecter" au spotnik sur l'adresse IP lue précédemment. Une fois connecté en root, mot de passe un écran noir apparaît et vous demande le "password" c'est le mot de passe : rentrez simplement "spotnik" sans les guillemets rien n’apparaît pendant la saisie c'est normal.
 
-le menu qui permets de configurer tout le spotnik est disponible avec la commande est "spot" sans les guillemets 
+le menu qui permets de configurer tout le spotnik est disponible avec la commande "spot" sans les guillemets 
 
 un écran bleu permets de sélectionner à l'aide des flèches du clavier l'opération que vous souhaiter réaliser.
-les 9 premiers choix permettent de re démarrer le spotnik sur un des 3 "réseau" RRF,FON,EchoLink disponibles ou des 5 salons à thèmes
+les 9 premiers choix permettent de re démarrer le spotnik sur un des 3 "réseau" RRF,FON,EchoLink disponibles ou des 6 salons à thèmes
 le 11 ème choix permets de voir le système tourner dans une console.
 
 le choix 12 permets de configurer le réseau en Wifi soit via le Smartphone, j'y reviendrais.
@@ -41,7 +41,7 @@ le choix 12 permets de configurer le réseau en Wifi soit via le Smartphone, j'y
 le choix 13 permets de régler la sortie audio l'entrée venant du TX se règle avec le bouton "volume" du TX selon le type de branchement effectué.
 
 les choix 14,15,16 permettent de configurer finement les différents fichiers de configuration du spotnik 
-le choix 14 "Editer Svxlink.cfg pour les reflectors" s'occupe des 2 réseau majeurs RRF et FON ainsi que des 7 salons. 
+le choix 14 "Editer Svxlink.cfg pour les reflectors" s'occupe des 2 réseau majeurs RRF et FON ainsi que des 6 salons. 
 le choix 15 "Editer Svxlink.echo pour EchoLink" correspond au fichier de configuration de la partie radio d'EchoLink. 
 le choix 16 "Editer ModuleEchoLink.conf" correspond au fichier de connexion au réseau Echolink.
  
@@ -86,7 +86,7 @@ les choix principaux sont disponible via une séquence DTMF résumé ci-dessous:
 
 * 93 : Annonce l'adresse IP du spotnik via la radio
 * 94 : force la connexion au point d'accès Wifi "SPOTNIK"  
-* 95 : Mode Autonome et relais Perroquet
+* 95 : Mode relais Perroquet
 * 96 : relance le spotnik sur le "Réseau des Répéteurs Francophones"
 * 97 : relance le spotnik sur le "French Open Network"
 * 98 : relance le spotnik sur le "Salon Technique"
