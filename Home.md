@@ -137,5 +137,5 @@ le 6eme ecran "About" vous permets de connaître la liste des développeurs ou c
     
 
   
-Pour commander des CI ou des interfaces Spotnik, reportez vous à la page https://f5nlg.wordpress.com/2016/01/06/svx-boutique/ 
+Pour commander des CI ou des interfaces Spotnik, reportez vous à la page https://boutique.spotnik.org/prestashop/fr/
 
